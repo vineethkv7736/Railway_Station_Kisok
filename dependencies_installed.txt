@@ -1,0 +1,19 @@
+using python 3.11
+
+brew install python3 portaudio
+python3 -m venv venv
+source venv/bin/activate
+pip install --upgrade pip
+
+pip install openai-whisper faster-whisper
+pip install gTTS playsound
+pip install langdetect
+pip install fastapi uvicorn
+pip install transformers sentencepiece
+pip install chromadb faiss-cpu
+pip install requests
+
+brew install portaudio
+pip install pyaudio
+
+pip install langdetect googletrans==4.0.0-rc1
